@@ -169,6 +169,7 @@ p { margin: 6px 0; }
 .badge { display: inline-block; padding: 1px 6px; border-radius: 5px; font-size: 11px; font-weight: 700; letter-spacing: 0.02em; border: 1px solid var(--border); background: var(--surface-2); }
 .badge.kind-tx { color: var(--text-primary); box-shadow: inset 3px 0 0 var(--series-1); }
 .badge.kind-rx { color: var(--text-primary); box-shadow: inset 3px 0 0 var(--series-3); }
+.badge.kind-hf { color: var(--text-primary); box-shadow: inset 3px 0 0 var(--series-5); }
 .badge.sim { background: var(--warning); color: #0b0b0b; border-color: transparent; }
 .banner { display: flex; gap: 8px; align-items: flex-start; padding: 8px 10px; border-radius: 8px; background: var(--surface-2); margin: 8px 0; font-size: 13px; }
 .banner.bad .chip-icon { background: var(--critical); }
@@ -271,6 +272,8 @@ table.values td.num { font-weight: 600; }
 /* ── dialogs ── */
 .dlg { border: 1px solid var(--border); border-radius: 12px; background: var(--surface-1); color: var(--text-primary); padding: 0; max-width: min(560px, 94vw); width: 100%; }
 .dlg[data-kind="manual"] { max-width: min(760px, 94vw); }
+.dlg[data-kind="diag"] { max-width: min(860px, 94vw); }
+pre.diag { white-space: pre-wrap; overflow-wrap: anywhere; max-height: 60vh; overflow: auto; margin: 8px 0 0; padding: 10px 12px; border-radius: 8px; background: var(--surface-2); border: 1px solid var(--border); }
 .dlg::backdrop { background: rgba(0, 0, 0, 0.35); }
 .form { padding: 18px 20px; display: flex; flex-direction: column; gap: 6px; }
 .form h2 { font-size: 17px; margin-bottom: 4px; }

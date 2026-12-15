@@ -2,7 +2,7 @@
 
 **https://bynarical.github.io/mr-ble-monitor/**
 
-MR TX/RX 보드(MR Link 펌웨어)를 블루투스로 읽어 값과 그래프를 보여 주는 MR BLE Monitor의 웹 페이지판임.
+MR TX/RX·HF TX 보드(MR Link 펌웨어)를 블루투스로 읽어 값과 그래프를 보여 주는 MR BLE Monitor의 웹 페이지판임.
 이 저장소에는 빌드된 페이지만 있음(소스와 PC·안드로이드 앱은 사내 보관).
 
 - 쓸 수 있는 브라우저: Windows·macOS의 **Chrome·Edge**, Android의 **Chrome**, 아이폰·아이패드는 **Bluefy** 브라우저(App Store 무료 앱).
@@ -13,7 +13,7 @@ MR TX/RX 보드(MR Link 펌웨어)를 블루투스로 읽어 값과 그래프를
 
 ---
 
-The web page edition of MR BLE Monitor: reads MR TX/RX boards (MR Link firmware) over Bluetooth and shows values and charts.
+The web page edition of MR BLE Monitor: reads MR TX/RX and HF TX boards (MR Link firmware) over Bluetooth and shows values and charts.
 This repository holds the built page only.
 
 - Browsers: **Chrome or Edge** on Windows and macOS, **Chrome** on Android; **Bluefy** (free on the App Store) on iPhone and iPad.
